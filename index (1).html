@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harika S | Business Analyst & Data Analyst Portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio website for a business and data analyst. It shows a summary, skills, work experience, two data projects, education and a CBAP certification, with contact links. Clean, modern look with navy and teal accents and automatic dark mode.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f9fc;--card:#fff;--ink:#0f1b2d;--mute:#5a6a80;--line:#e3e8f0;--navy:#0f2747;--teal:#0e9f8e;--teal-soft:#e2f6f3;--shadow:0 6px 24px rgba(15,39,71,.07)}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#121c2f;--ink:#eaf0fa;--mute:#9db0c9;--line:#22304a;--navy:#e8f0ff;--teal:#2dd4bf;--teal-soft:#10302f;--shadow:none}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:800;color:var(--navy);letter-spacing:-.02em}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:14px;font-weight:500}
+nav ul a{color:var(--mute)}nav ul a:hover{color:var(--teal);text-decoration:none}
+@media(max-width:640px){nav ul{gap:12px;font-size:13px}nav ul li:nth-child(n+5){display:none}}
+</style>
+<nav><div class="wrap"><span class="logo">Harika S</span>
+<ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<style>
+.hero{padding:84px 0 64px}
+.hero .grid{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
+.pill{display:inline-block;background:var(--teal-soft);color:var(--teal);font-weight:600;font-size:13px;padding:6px 14px;border-radius:99px}
+h1{font-size:clamp(36px,6vw,58px);line-height:1.08;margin:18px 0 14px;letter-spacing:-.03em;color:var(--navy);font-weight:800}
+h1 span{color:var(--teal)}
+.lead{font-size:18px;color:var(--mute);max-width:560px;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid var(--line)}
+.btn.p{background:var(--navy);color:var(--bg);border-color:var(--navy)}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:30px;color:var(--navy);letter-spacing:-.02em}
+.stat small{color:var(--mute);font-size:13px}
+@media(max-width:780px){.hero .grid{grid-template-columns:1fr}}
+</style>
+<header class="hero"><div class="wrap grid">
+<div>
+<span class="pill">Business Analyst · Data Analyst · AI-enabled analytics</span>
+<h1>Turning business questions into <span>clear, trusted numbers.</span></h1>
+<p class="lead">I'm Harika, a Business Analyst with 4+ years in financial services and healthcare. I build dashboards, reconcile every figure to its source, and explain results in plain language. I also apply AI (LLMs, RAG, NLP) to real reporting problems.</p>
+<div class="btns"><a class="btn p" href="#projects">View projects</a><a class="btn" href="#contact">Contact me</a></div>
+</div>
+<div class="stats">
+<div class="stat"><b>4+</b><small>Years in finance &amp; healthcare analytics</small></div>
+<div class="stat"><b>SQL + BI</b><small>Power BI, Tableau, Python, Streamlit</small></div>
+<div class="stat"><b>M.S.</b><small>Information Science (ML), Univ. of Arizona</small></div>
+<div class="stat"><b>4</b><small>Data &amp; AI projects on GitHub</small></div>
+</div></div></header>
+
+<style>
+section{padding:64px 0}
+.eyebrow{color:var(--teal);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+h2{font-size:32px;margin:6px 0 28px;letter-spacing:-.02em;color:var(--navy)}
+.about p{max-width:760px;font-size:17px;color:var(--mute);margin:0 0 14px}
+.about strong{color:var(--ink)}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:14px;font-weight:500}
+</style>
+<section id="about" class="about"><div class="wrap">
+<div class="eyebrow">About</div><h2>Bridging business and data</h2>
+<p>I turn business questions into <strong>dashboards and reports people can trust</strong>. I check every number against the source system before it goes out.</p>
+<p>My day-to-day covers <strong>requirements gathering, user stories, UAT and stakeholder communication</strong>, plus the SQL and Python behind the analysis. I explain findings to non-technical teams in plain language.</p>
+<p><strong>AI is part of how I work and what I build.</strong> I prototyped a RAG-based LLM assistant for reporting questions, compared classic ML, BERT and an OpenAI LLM on text classification, and built an LLM translation app. I use Claude Code and Copilot to move faster, and I review and test every output.</p>
+<div class="chips"><span class="chip">Financial services</span><span class="chip">Healthcare claims &amp; enrollment</span><span class="chip">KPI reporting</span><span class="chip">Data validation</span></div>
+</div></section>
+
+<style>
+#skills{background:var(--card);border-block:1px solid var(--line)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.sk div{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px}
+.sk h3{margin:0 0 12px;font-size:16px;color:var(--navy)}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tags span{background:var(--teal-soft);color:var(--teal);font-size:13px;font-weight:600;padding:4px 11px;border-radius:8px}
+</style>
+<section id="skills"><div class="wrap">
+<div class="eyebrow">Skills</div><h2>Tools &amp; strengths</h2>
+<div class="sk">
+<div><h3>Analysis &amp; reporting</h3><div class="tags"><span>SQL</span><span>Python</span><span>Pandas</span><span>NumPy</span><span>Excel</span><span>KPI tracking</span><span>Variance &amp; trend analysis</span><span>EDA</span></div></div>
+<div><h3>BI &amp; visualization</h3><div class="tags"><span>Power BI</span><span>Tableau</span><span>Streamlit</span><span>Dashboard design</span></div></div>
+<div><h3>Business analysis</h3><div class="tags"><span>Requirements gathering</span><span>BRD / FRD</span><span>User stories</span><span>Gap analysis</span><span>UAT</span><span>Stakeholder management</span></div></div>
+<div><h3>Data quality</h3><div class="tags"><span>Validation</span><span>Reconciliation</span><span>Data mapping</span><span>Anomaly research</span></div></div>
+<div><h3>Platforms &amp; databases</h3><div class="tags"><span>PostgreSQL</span><span>SQL Server</span><span>MySQL</span><span>Oracle</span><span>Azure Databricks</span><span>PySpark</span></div></div>
+<div><h3>AI &amp; GenAI</h3><div class="tags"><span>OpenAI API (GPT-4o)</span><span>Prompt engineering</span><span>RAG &amp; embeddings</span><span>LLM evaluation</span><span>BERT / NLP</span><span>scikit-learn</span><span>Claude Code</span><span>GitHub Copilot</span></div></div>
+<div><h3>Process &amp; delivery</h3><div class="tags"><span>Agile</span><span>Scrum</span><span>SDLC</span><span>Git / GitHub</span><span>Jupyter</span></div></div>
+</div></div></section>
+
+<style>
+.tl{border-left:2px solid var(--line);margin-left:6px;padding-left:28px}
+.job{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:22px;box-shadow:var(--shadow)}
+.job::before{content:"";position:absolute;left:-38px;top:30px;width:14px;height:14px;border-radius:50%;background:var(--teal);border:3px solid var(--bg)}
+.job h3{margin:0;font-size:19px;color:var(--navy)}
+.meta{color:var(--mute);font-size:14px;margin:2px 0 12px}
+.job ul{margin:0;padding-left:20px;color:var(--mute)}.job li{margin-bottom:7px}
+.job li b{color:var(--ink);font-weight:600}
+</style>
+<section id="experience"><div class="wrap">
+<div class="eyebrow">Experience</div><h2>Where I've worked</h2>
+<div class="tl">
+<div class="job"><h3>Business Analyst, Accenture</h3><div class="meta">Mar 2025 – Present · USA · Financial services client</div>
+<ul>
+<li>Build <b>Power BI dashboards</b> for KPI tracking, portfolio trends and management reporting.</li>
+<li>Lead discovery sessions and turn business needs into <b>requirements, user stories and dashboard mockups</b>.</li>
+<li>Write SQL (joins, CTEs, window functions) to map data and <b>reconcile dashboards to source systems</b> and financial statements.</li>
+<li>Run variance and trend analysis and share recommendations with stakeholders.</li>
+<li>Lead <b>UAT</b>: test scripts, defect logging and follow-up until issues close.</li>
+<li>Built Python data-quality checks for duplicates, nulls and reconciliation totals, so issues are caught earlier.</li>
+<li>Prototyped a <b>RAG-based LLM assistant</b> for reporting questions, combining SQL metric retrieval with document search.</li>
+</ul></div>
+<div class="job"><h3>Business Analyst, LTIMindtree</h3><div class="meta">Jun 2022 – Dec 2024 · India · Healthcare client</div>
+<ul>
+<li>Turned reporting needs into <b>Power BI dashboards</b> tracking healthcare KPIs, utilization trends and data quality.</li>
+<li>Analyzed claims, member, provider and enrollment data with SQL and Pandas; fixed duplicates and mismatches so reports matched source totals.</li>
+<li>Logged data-quality issues and explained their business impact so owners could fix them.</li>
+<li>Wrote user guides and ran rollout and training sessions for new dashboards.</li>
+<li>Prepared datasets for AI/ML-assisted analysis following privacy-aware practices.</li>
+</ul></div>
+</div></div></section>
+
+<style>
+#projects{background:var(--card);border-block:1px solid var(--line)}
+.pj{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+.proj{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.proj:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.proj h3{margin:0 0 8px;font-size:21px;color:var(--navy);line-height:1.25}
+.proj p{color:var(--mute);margin:0 0 14px}
+.proj .tags{margin:auto 0 18px}
+.proj .tags span{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.links a{font-weight:600;font-size:14px;margin-right:18px}
+.flow{font-size:13px;color:var(--mute);background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:10px 12px;margin-bottom:14px}
+</style>
+<section id="projects"><div class="wrap">
+<div class="eyebrow">Projects</div><h2>Selected work</h2>
+<div class="pj">
+<article class="proj"><h3>Telco Customer Churn Prediction &amp; Retention Analytics</h3>
+<p>An end-to-end churn analysis on the public Telco dataset. The final model is Logistic Regression, and a live Tableau dashboard shows who is likely to leave and why, so a retention team can act on it.</p>
+<div class="flow">Data → PostgreSQL → Python modeling → Tableau dashboard</div>
+<div class="tags"><span>Python</span><span>PostgreSQL</span><span>scikit-learn</span><span>XGBoost</span><span>Tableau Public</span></div>
+<div class="links"><a href="https://github.com/HarikaS1910/telco-churn-prediction" target="_blank" rel="noopener">View on GitHub →</a></div></article>
+
+<article class="proj"><h3>MBTA Transit Performance Monitor</h3>
+<p>Collects live Boston transit data, stores it in a database, analyzes delays with SQL, and presents the results in a Streamlit dashboard that anyone can read without technical background.</p>
+<div class="flow">Live API → collector → SQLite → SQL analysis → Streamlit</div>
+<div class="tags"><span>Python</span><span>SQLite</span><span>SQL</span><span>Streamlit</span><span>GitHub</span></div>
+<div class="links"><a href="https://github.com/HarikaS1910/mbta-transit-monitor" target="_blank" rel="noopener">View on GitHub →</a></div></article>
+<article class="proj"><h3>Airline Tweet Sentiment: ML vs BERT vs LLM <span class="pill" style="font-size:11px;vertical-align:middle">AI</span></h3>
+<p>Compares Logistic Regression, BERT and an OpenAI LLM for classifying airline tweet sentiment, with a Tableau visualization of the results.</p>
+<div class="flow">Tweets → Logistic Regression / BERT / OpenAI LLM → comparison → Tableau</div>
+<div class="tags"><span>Python</span><span>BERT</span><span>OpenAI API</span><span>scikit-learn</span><span>Tableau</span></div>
+<div class="links"><a href="https://github.com/HarikaS1910/airline-sentiment-analysis" target="_blank" rel="noopener">View on GitHub →</a></div></article>
+
+<article class="proj"><h3>English–Spanish Translator <span class="pill" style="font-size:11px;vertical-align:middle">AI</span></h3>
+<p>An LLM-powered translation app built in Python for English and Spanish text.</p>
+<div class="flow">Input text → prompt → LLM → translation</div>
+<div class="tags"><span>Python</span><span>OpenAI API</span><span>Prompt engineering</span></div>
+<div class="links"><a href="https://github.com/HarikaS1910/english-spanish-translator" target="_blank" rel="noopener">View on GitHub →</a></div></article>
+</div></div></section>
+
+<style>
+.ed{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.ed div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.ed h3{margin:0 0 4px;font-size:17px;color:var(--navy)}.ed p{margin:0;color:var(--mute)}
+</style>
+<section id="education"><div class="wrap">
+<div class="eyebrow">Education</div><h2>Education</h2>
+<div class="ed">
+<div><h3>M.S. in Information Science (Machine Learning)</h3><p>University of Arizona, Tucson, AZ</p></div>
+</div></div></section>
+
+<style>
+#contact{background:var(--navy);color:var(--bg);text-align:center;padding:76px 0}
+#contact h2{color:var(--bg);margin-bottom:10px}
+#contact p{max-width:520px;margin:0 auto 26px;opacity:.85}
+#contact .eyebrow{color:#5eead4}
+#contact .btn{border-color:rgba(255,255,255,.35);color:var(--bg)}
+#contact .btn.p{background:#2dd4bf;color:#0b1220;border-color:#2dd4bf}
+@media (prefers-color-scheme:dark){#contact{background:#121c2f}#contact,#contact h2,#contact .btn{color:#eaf0fa}}
+footer{padding:22px 0;text-align:center;font-size:13px;color:var(--mute)}
+</style>
+<section id="contact"><div class="wrap">
+<div class="eyebrow">Contact</div><h2>Let's work together</h2>
+<p>I'm open to Business Analyst, Data Analyst and BI Analyst roles. The best way to reach me is email or LinkedIn.</p>
+<div class="btns" style="justify-content:center">
+<a class="btn p" href="mailto:harikas0191@gmail.com">harikas0191@gmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/harika-s-2b67b4421" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/HarikaS1910" target="_blank" rel="noopener">GitHub</a>
+</div></div></section>
+<footer>© 2026 Harika S</footer>
+</body>
+</html>
